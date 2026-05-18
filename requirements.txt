@@ -1,0 +1,10 @@
+### `requirements.txt`
+
+```txt
+torch
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+notebook
